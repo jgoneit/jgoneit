@@ -10,6 +10,7 @@
 | [Tessera](https://github.com/jgoneit/tessera) | 격자를 고르고 방향키로 창을 옮기는 macOS 메뉴바 앱(Swift). [웹에서 체험](https://jgoneit.github.io/tessera/?lang=ko#demo) |
 | [Docker2U](https://github.com/jgoneit/Docker2U) | 내 Mac의 Docker 컨테이너 상태·로그·터미널을 한 화면에서 보는 데스크톱 앱(TypeScript) |
 | [claude-statusline](https://github.com/jgoneit/claude-statusline) | Claude Code 상태 줄에 컨텍스트·사용 한도·git 상태를 보여 주는 스크립트 |
+| [claude-statusline-xmas](https://github.com/jgoneit/claude-statusline-xmas) | 상태 줄 옆 빈 공간에 ASCII 눈이 내려 쌓이고 눈사람·산타가 움직이는 claude-statusline 크리스마스판 |
 
 #### 오픈소스 기여
 
