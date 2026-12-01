@@ -6,6 +6,7 @@
 
 | 저장소 | 설명 |
 | --- | --- |
+| [assay-harness](https://github.com/jgoneit/assay-harness) | Claude Code·Codex가 끝낸 변경을 코드를 다 읽지 않고, assay-harness가 직접 확인한 사실과 에이전트가 쓴 브리프 한 장으로 믿을지 정하게 하는 도구(Go). jaekit의 후속 |
 | [jaekit](https://github.com/jgoneit/jaekit) | Claude Code·Codex에 맡긴 작업이 정말 끝났는지, 미리 적은 목표와 검사 기록으로 판단하게 하는 도구 |
 | [Tessera](https://github.com/jgoneit/tessera) | 격자를 고르고 방향키로 창을 옮기는 macOS 메뉴바 앱(Swift). [웹에서 체험](https://jgoneit.github.io/tessera/?lang=ko#demo) |
 | [Docker2U](https://github.com/jgoneit/Docker2U) | 내 Mac의 Docker 컨테이너 상태·로그·터미널을 한 화면에서 보는 데스크톱 앱(TypeScript) |
